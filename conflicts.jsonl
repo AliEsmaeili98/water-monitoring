@@ -1,0 +1,5 @@
+{"event_id":"A101","station_id":"PS-01","observed_at":"2026-12-01T09:00:00+00:00","flow_lps":12.0}
+{"event_id":"A101","station_id":"PS-01","observed_at":"2026-12-01T09:00:00+00:00","flow_lps":12.0}
+{"event_id":"A102","station_id":"PS-01","observed_at":"2026-12-01T09:01:00+00:00","flow_lps":12.5}
+{"event_id":"A103","station_id":"PS-01","observed_at":"2026-12-01T09:01:00+00:00","flow_lps":19.8}
+{"event_id":"A104","station_id":"PS-02","observed_at":"2026-12-01T09:01:00+00:00","flow_lps":19.8}
