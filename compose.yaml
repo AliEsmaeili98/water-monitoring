@@ -5,6 +5,10 @@ services:
     volumes:
       - ./mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
 
+  publisher:
+    build: .
+    profiles: ["tools"]
+
   client:
     image: eclipse-mosquitto:2.0.23
     profiles: ["tools"]
