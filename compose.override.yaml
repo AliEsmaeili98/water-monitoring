@@ -1,0 +1,5 @@
+services:
+  publisher:
+    volumes:
+      - ./publisher.py:/app/publisher.py:ro
+      - ./water_station.py:/app/water_station.py:ro
