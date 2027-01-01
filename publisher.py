@@ -55,6 +55,7 @@ def main():
 
     try:
         while total_generated < READING_COUNT or buffer:
+            assert total_generated == total_acknowledged + len(buffer)
             if time.monotonic() >= next_sample and total_generated < READING_COUNT:
                 reading = make_reading(total_generated)
                 buffer.append(reading)
